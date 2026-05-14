@@ -213,7 +213,7 @@ textarea {
   overflow: hidden;
   border-radius: 6px;
   box-shadow: 0 8px 32px rgba(44,58,74,0.18);
-  background: #3d3050 url('BG.png') center/cover no-repeat;
+  background: #3d3050 center/cover no-repeat;
   flex-shrink: 0;
 }
 #bg-img { display: none; }
@@ -979,6 +979,7 @@ async function downloadPNG() {
 })();
 
 /* ─────────── Init ─────────── */
+$('the-canvas').style.backgroundImage = 'url(' + BG_DATA + ')';
 addRow();
 updateAddBtn();
 updateContainerLayout();
